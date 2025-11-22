@@ -55,7 +55,7 @@ function App() {
           </div>
         ))}
         {loading && (
-          <div className="text-center text-secondary my-3">⏳ Loading...</div>
+          <div className="text-center text-secondary my-3">⏳ SABAR KARO...</div>
         )}
         <div ref={chatEndRef} /> {/* for auto-scroll */}
       </div>
